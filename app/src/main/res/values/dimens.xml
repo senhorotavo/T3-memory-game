@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dimensões exatas das cartas -->
+    <dimen name="largura_carta">65dp</dimen>
+    <dimen name="altura_carta">80dp</dimen>
+
+    <!-- Espaçamentos (Margens) entre as cartas -->
+    <dimen name="espaco_horizontal">5dp</dimen>
+    <dimen name="espaco_vertical">15dp</dimen>
+</resources>

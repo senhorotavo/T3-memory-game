@@ -1,0 +1,17 @@
+REQUISITOS
+
+[ok] Estrutura 30 cartas 
+[ok] 6 linhas x 5 colunas]
+[ok] tocar duas cartas para revela-las
+[ok] acerotu par, mantem turno e +1 pto
+[ok] errou oculta cartas e troca vez
+[] mostrar placar ao final do jogo, vencedor e botão de reinicio
+[ok] tablerow na matriz de cartas
+[ok] embaralhamento com shuffle()
+[] temporizador para interface
+[] isolar regras do jogo em métodos separados
+	[] embaralhar
+	[] validar acerto
+	[] pontuação
+
+

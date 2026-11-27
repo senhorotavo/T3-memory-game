@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootScrollView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fundo"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:gravity="center_horizontal">
+
+        <!-- CABEÇALHO DO JOGO EM UMA CAIXA DESTACADA -->
+        <TextView
+            android:id="@+id/tvGameTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/bg_titulo_box"
+            android:fontFamily="sans-serif-rounded"
+            android:gravity="center"
+            android:text="@string/game_title"
+            android:textColor="@color/texto_padrao"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <!-- CAIXA SEPARADA COM A TABELA DE PONTUAÇÃO (ABAIXO DO TÍTULO E ACIMA DO CARTEADO) -->
+        <LinearLayout
+            android:id="@+id/layoutScoreBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/bg_placar_box"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:padding="6dp">
+
+            <TextView
+                android:id="@+id/tvPlayer1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@drawable/bg_player_active"
+                android:fontFamily="sans-serif-rounded"
+                android:gravity="center"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="8dp"
+                android:text="@string/player_1_score_initial"
+                android:textColor="#FFFFFF"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <View
+                android:layout_width="1dp"
+                android:layout_height="28dp"
+                android:layout_marginHorizontal="6dp"
+                android:background="#CCCCCC" />
+
+            <TextView
+                android:id="@+id/tvPlayer2"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@drawable/bg_player_inactive"
+                android:fontFamily="sans-serif-rounded"
+                android:gravity="center"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="8dp"
+                android:text="@string/player_2_score_initial"
+                android:textColor="#000000"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- TABULEIRO DO JOGO (CARTEADO) UTILIZANDO TABLELAYOUT -->
+        <TableLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="16dp">
+
+            <!-- LINHA 1 -->
+            <TableRow
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_marginBottom="@dimen/espaco_vertical">
+
+                <ImageButton android:id="@+id/button1" android:layout_width="@dimen/largura_carta" android:layout_height="@dimen/altura_carta" android:layout_marginEnd="@dimen/espaco_horizontal" android:padding="0dp" android:scaleType="centerCrop" android:background="@drawable/verso" android:contentDescription="@string/card_desc_1" />
+                <ImageButton android:id="@+id/button2" android:layout_width="@dimen/largura_carta" android:layout_height="@dimen/altura_carta" android:layout_marginEnd="@dimen/espaco_horizontal" android:padding="0dp" android:scaleType="centerCrop" android:background="@drawable/verso" android:contentDescription="@string/card_desc_2" />
+                <ImageButton android:id="@+id/button3" android:layout_width="@dimen/largura_carta" android:layout_height="@dimen/altura_carta" android:layout_marginEnd="@dimen/espaco_horizontal" android:padding="0dp" android:scaleType="centerCrop" android:background="@drawable/verso" android:contentDescription="@string/card_desc_3" />
+                <ImageButton android:id="@+id/button4" android:layout_width="@dimen/largura_carta" android:layout_height="@dimen/altura_carta" android:layout_marginEnd="@dimen/espaco_horizontal" android:padding="0dp" android:scaleType="centerCrop" android:background="@drawable/verso" android:contentDescription="@string/card_desc_4" />
+                <ImageButton android:id="@+id/button5" android:layout_width="@dimen/largura_carta" android:layout_height="@dimen/altura_carta" android:padding="0dp" android:scaleType="centerCrop" android:background="@drawable/verso" android:contentDescription="@string/card_desc_5" />
+            </TableRow>
+
+            <!-- LINHA 2 -->
+            <TableRow
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_marginBottom="@dimen/espaco_vertical">
+
+                <ImageButton android:id="@+id/button6" android:layout_width="@dimen/largura_carta" android:layout_height="@dimen/altura_carta" android:layout_marginEnd="@dimen/espaco_horizontal" android:padding="0dp" android:scaleType="centerCrop" android:background="@drawable/verso" android:contentDescription="@string/card_desc_6" />
+                <ImageButton android:id="@+id/button7" android:layout_width="@dimen/largura_carta" android:layout_height="@dimen/altura_carta" android:layout_marginEnd="@dimen/espaco_horizontal" android:padding="0dp" android:scaleType="centerCrop" android:background="@drawable/verso" android:contentDescription="@string/card_desc_7" />
+                <ImageButton android:id="@+id/button8" android:layout_width="@dimen/largura_carta" android:layout_height="@dimen/altura_carta" android:layout_marginEnd="@dimen/espaco_horizontal" android:padding="0dp" android:scaleType="centerCrop" android:background="@drawable/verso" android:contentDescription="@string/card_desc_8" />
+                <ImageButton android:id="@+id/button9" android:layout_width="@dimen/largura_carta" android:layout_height="@dimen/altura_carta" android:layout_marginEnd="@dimen/espaco_horizontal" android:padding="0dp" android:scaleType="centerCrop" android:background="@drawable/verso" android:contentDescription="@string/card_desc_9" />
+                <ImageButton android:id="@+id/button10" android:layout_width="@dimen/largura_carta" android:layout_height="@dimen/altura_carta" android:padding="0dp" android:scaleType="centerCrop" android:background="@drawable/verso" android:contentDescription="@string/card_desc_10" />
+            </TableRow>
+
+            <!-- LINHA 3 -->
+            <TableRow
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_marginBottom="@dimen/espaco_vertical">
+
+                <ImageButton android:id="@+id/button11" android:layout_width="@dimen/largura_carta" android:layout_height="@dimen/altura_carta" android:layout_marginEnd="@dimen/espaco_horizontal" android:padding="0dp" android:scaleType="centerCrop" android:background="@drawable/verso" android:contentDescription="@string/card_desc_11" />
+                <ImageButton android:id="@+id/button12" android:layout_width="@dimen/largura_carta" android:layout_height="@dimen/altura_carta" android:layout_marginEnd="@dimen/espaco_horizontal" android:padding="0dp" android:scaleType="centerCrop" android:background="@drawable/verso" android:contentDescription="@string/card_desc_12" />
+                <ImageButton android:id="@+id/button13" android:layout_width="@dimen/largura_carta" android:layout_height="@dimen/altura_carta" android:layout_marginEnd="@dimen/espaco_horizontal" android:padding="0dp" android:scaleType="centerCrop" android:background="@drawable/verso" android:contentDescription="@string/card_desc_13" />
+                <ImageButton android:id="@+id/button14" android:layout_width="@dimen/largura_carta" android:layout_height="@dimen/altura_carta" android:layout_marginEnd="@dimen/espaco_horizontal" android:padding="0dp" android:scaleType="centerCrop" android:background="@drawable/verso" android:contentDescription="@string/card_desc_14" />
+                <ImageButton android:id="@+id/button15" android:layout_width="@dimen/largura_carta" android:layout_height="@dimen/altura_carta" android:padding="0dp" android:scaleType="centerCrop" android:background="@drawable/verso" android:contentDescription="@string/card_desc_15" />
+            </TableRow>
+
+            <!-- LINHA 4 -->
+            <TableRow
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_marginBottom="@dimen/espaco_vertical">
+
+                <ImageButton android:id="@+id/button16" android:layout_width="@dimen/largura_carta" android:layout_height="@dimen/altura_carta" android:layout_marginEnd="@dimen/espaco_horizontal" android:padding="0dp" android:scaleType="centerCrop" android:background="@drawable/verso" android:contentDescription="@string/card_desc_16" />
+                <ImageButton android:id="@+id/button17" android:layout_width="@dimen/largura_carta" android:layout_height="@dimen/altura_carta" android:layout_marginEnd="@dimen/espaco_horizontal" android:padding="0dp" android:scaleType="centerCrop" android:background="@drawable/verso" android:contentDescription="@string/card_desc_17" />
+                <ImageButton android:id="@+id/button18" android:layout_width="@dimen/largura_carta" android:layout_height="@dimen/altura_carta" android:layout_marginEnd="@dimen/espaco_horizontal" android:padding="0dp" android:scaleType="centerCrop" android:background="@drawable/verso" android:contentDescription="@string/card_desc_18" />
+                <ImageButton android:id="@+id/button19" android:layout_width="@dimen/largura_carta" android:layout_height="@dimen/altura_carta" android:layout_marginEnd="@dimen/espaco_horizontal" android:padding="0dp" android:scaleType="centerCrop" android:background="@drawable/verso" android:contentDescription="@string/card_desc_19" />
+                <ImageButton android:id="@+id/button20" android:layout_width="@dimen/largura_carta" android:layout_height="@dimen/altura_carta" android:padding="0dp" android:scaleType="centerCrop" android:background="@drawable/verso" android:contentDescription="@string/card_desc_20" />
+            </TableRow>
+
+            <!-- LINHA 5 -->
+            <TableRow
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_marginBottom="@dimen/espaco_vertical">
+
+                <ImageButton android:id="@+id/button21" android:layout_width="@dimen/largura_carta" android:layout_height="@dimen/altura_carta" android:layout_marginEnd="@dimen/espaco_horizontal" android:padding="0dp" android:scaleType="centerCrop" android:background="@drawable/verso" android:contentDescription="@string/card_desc_21" />
+                <ImageButton android:id="@+id/button22" android:layout_width="@dimen/largura_carta" android:layout_height="@dimen/altura_carta" android:layout_marginEnd="@dimen/espaco_horizontal" android:padding="0dp" android:scaleType="centerCrop" android:background="@drawable/verso" android:contentDescription="@string/card_desc_22" />
+                <ImageButton android:id="@+id/button23" android:layout_width="@dimen/largura_carta" android:layout_height="@dimen/altura_carta" android:layout_marginEnd="@dimen/espaco_horizontal" android:padding="0dp" android:scaleType="centerCrop" android:background="@drawable/verso" android:contentDescription="@string/card_desc_23" />
+                <ImageButton android:id="@+id/button24" android:layout_width="@dimen/largura_carta" android:layout_height="@dimen/altura_carta" android:layout_marginEnd="@dimen/espaco_horizontal" android:padding="0dp" android:scaleType="centerCrop" android:background="@drawable/verso" android:contentDescription="@string/card_desc_24" />
+                <ImageButton android:id="@+id/button25" android:layout_width="@dimen/largura_carta" android:layout_height="@dimen/altura_carta" android:padding="0dp" android:scaleType="centerCrop" android:background="@drawable/verso" android:contentDescription="@string/card_desc_25" />
+            </TableRow>
+
+            <!-- LINHA 6 -->
+            <TableRow
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center">
+
+                <ImageButton android:id="@+id/button26" android:layout_width="@dimen/largura_carta" android:layout_height="@dimen/altura_carta" android:layout_marginEnd="@dimen/espaco_horizontal" android:padding="0dp" android:scaleType="centerCrop" android:background="@drawable/verso" android:contentDescription="@string/card_desc_26" />
+                <ImageButton android:id="@+id/button27" android:layout_width="@dimen/largura_carta" android:layout_height="@dimen/altura_carta" android:layout_marginEnd="@dimen/espaco_horizontal" android:padding="0dp" android:scaleType="centerCrop" android:background="@drawable/verso" android:contentDescription="@string/card_desc_27" />
+                <ImageButton android:id="@+id/button28" android:layout_width="@dimen/largura_carta" android:layout_height="@dimen/altura_carta" android:layout_marginEnd="@dimen/espaco_horizontal" android:padding="0dp" android:scaleType="centerCrop" android:background="@drawable/verso" android:contentDescription="@string/card_desc_28" />
+                <ImageButton android:id="@+id/button29" android:layout_width="@dimen/largura_carta" android:layout_height="@dimen/altura_carta" android:layout_marginEnd="@dimen/espaco_horizontal" android:padding="0dp" android:scaleType="centerCrop" android:background="@drawable/verso" android:contentDescription="@string/card_desc_29" />
+                <ImageButton android:id="@+id/button30" android:layout_width="@dimen/largura_carta" android:layout_height="@dimen/altura_carta" android:padding="0dp" android:scaleType="centerCrop" android:background="@drawable/verso" android:contentDescription="@string/card_desc_30" />
+            </TableRow>
+
+        </TableLayout>
+
+        <!-- ÁREA INFERIOR DE BOTOES DA TELA -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp">
+
+            <!-- Botão de Reinício, mostrado apenas no final do jogo -->
+            <Button
+                android:id="@+id/btn_reiniciar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:layout_centerVertical="true"
+                android:fontFamily="sans-serif-rounded"
+                android:text="@string/restart_game"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:visibility="gone" />
+
+            <!-- Botão Finalizar posicionado no CANTO INFERIOR DIREITO -->
+            <Button
+                android:id="@+id/btnSair"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:background="@drawable/bg_btn_sair"
+                app:backgroundTint="@color/vermelho_bordo"
+                android:fontFamily="sans-serif-rounded"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="0dp"
+                android:text="@string/btn_finalizar"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+        </RelativeLayout>
+
+    </LinearLayout>
+</ScrollView>

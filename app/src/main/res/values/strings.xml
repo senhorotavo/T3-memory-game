@@ -1,0 +1,62 @@
+<resources>
+    <string name="app_name">T3_Dengo_Momory_Game</string>
+    <string name="game_title">DENGO - Jogo da Memória</string>
+    <string name="player_1_score_initial">Jogador 1: 0</string>
+    <string name="player_2_score_initial">Jogador 2: 0</string>
+    <string name="player_1_score_format">Jogador 1: %1$d</string>
+    <string name="player_2_score_format">Jogador 2: %1$d</string>
+    <string name="player_score_name_format">%1$s: %2$d</string>
+    <string name="turn_player_1">Vez do Jogador 1</string>
+    <string name="turn_player_format">Vez do Jogador %1$d</string>
+    <string name="turn_player_name_format">Vez de: %1$s</string>
+    <string name="player_1_wins">Jogador 1 Venceu!</string>
+    <string name="player_2_wins">Jogador 2 Venceu!</string>
+    <string name="player_winner_name_format">%1$s Venceu!</string>
+    <string name="game_draw">O Jogo Empatou!</string>
+    <string name="game_over_winner_format">Fim de Jogo! %1$s</string>
+    <string name="restart_game">Reiniciar Jogo</string>
+    <string name="btn_finalizar">Finalizar</string>
+    <string name="btn_exit">Sair</string>
+
+    <string name="dialog_title_nomes">Identificação dos Jogadores</string>
+    <string name="hint_nome_jogador_1">Nome do Jogador 1</string>
+    <string name="hint_nome_jogador_2">Nome do Jogador 2</string>
+    <string name="btn_iniciar_jogo">Iniciar Jogo</string>
+
+    <string name="dialog_resultado_titulo">Resultado do Jogo</string>
+    <string name="vitoria_jogador_format">🏆 Vitória de %1$s!</string>
+    <string name="jogo_empatou_msg">🤝 O Jogo Empatou!</string>
+    <string name="detalhe_pares_format">%1$s: %2$d pares encontrados</string>
+    <string name="btn_jogar_novamente">Jogar Novamente</string>
+
+    <string name="card_desc_1">Carta 1</string>
+    <string name="card_desc_2">Carta 2</string>
+    <string name="card_desc_3">Carta 3</string>
+    <string name="card_desc_4">Carta 4</string>
+    <string name="card_desc_5">Carta 5</string>
+    <string name="card_desc_6">Carta 6</string>
+    <string name="card_desc_7">Carta 7</string>
+    <string name="card_desc_8">Carta 8</string>
+    <string name="card_desc_9">Carta 9</string>
+    <string name="card_desc_10">Carta 10</string>
+    <string name="card_desc_11">Carta 11</string>
+    <string name="card_desc_12">Carta 12</string>
+    <string name="card_desc_13">Carta 13</string>
+    <string name="card_desc_14">Carta 14</string>
+    <string name="card_desc_15">Carta 15</string>
+    <string name="card_desc_16">Carta 16</string>
+    <string name="card_desc_17">Carta 17</string>
+    <string name="card_desc_18">Carta 18</string>
+    <string name="card_desc_19">Carta 19</string>
+    <string name="card_desc_20">Carta 20</string>
+    <string name="card_desc_21">Carta 21</string>
+    <string name="card_desc_22">Carta 22</string>
+    <string name="card_desc_23">Carta 23</string>
+    <string name="card_desc_24">Carta 24</string>
+    <string name="card_desc_25">Carta 25</string>
+    <string name="card_desc_26">Carta 26</string>
+    <string name="card_desc_27">Carta 27</string>
+    <string name="card_desc_28">Carta 28</string>
+    <string name="card_desc_29">Carta 29</string>
+    <string name="card_desc_30">Carta 30</string>
+</resources>
